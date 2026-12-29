@@ -8,14 +8,6 @@
 
 [![GRAM overview with RoboCasa-Geom results, the model architecture, and real-world manipulation experiments](https://xpeng-robotics.github.io/gram/assets/figures/teaser_shadow.jpg)](https://xpeng-robotics.github.io/gram/)
 
-Lowering a table changes where a robot needs to grasp a can. Moving only the bowl changes where it needs to release the can. GRAM models the 3D relations between the hand, the object, and the placement target, then decodes those relations into action proposals that guide the robot alongside visual predictions.
-
-We evaluate how well the policy generalizes to new heights and layouts in **RoboCasa-Geom** and on the **IRON** humanoid robot.
-
-## Links
-
-[Project page](https://xpeng-robotics.github.io/gram/) · [arXiv](https://arxiv.org/abs/2612.40603) · [PDF](https://arxiv.org/pdf/2612.40603) · [HTML](https://arxiv.org/html/2612.40603v1)
-
 ## Citation
 
 ```bibtex
